@@ -23,6 +23,7 @@ This contains DSA questions that I solve...
 | [0005-longest-palindromic-substring](https://github.com/adityakumarx/DSA_Practice/tree/master/0005-longest-palindromic-substring) |
 | [0008-string-to-integer-atoi](https://github.com/adityakumarx/DSA_Practice/tree/master/0008-string-to-integer-atoi) |
 | [0013-roman-to-integer](https://github.com/adityakumarx/DSA_Practice/tree/master/0013-roman-to-integer) |
+| [0020-valid-parentheses](https://github.com/adityakumarx/DSA_Practice/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/adityakumarx/DSA_Practice/tree/master/0022-generate-parentheses) |
 | [0125-valid-palindrome](https://github.com/adityakumarx/DSA_Practice/tree/master/0125-valid-palindrome) |
 | [0205-isomorphic-strings](https://github.com/adityakumarx/DSA_Practice/tree/master/0205-isomorphic-strings) |
@@ -225,11 +226,13 @@ This contains DSA questions that I solve...
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/adityakumarx/DSA_Practice/tree/master/0020-valid-parentheses) |
 | [1021-remove-outermost-parentheses](https://github.com/adityakumarx/DSA_Practice/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/adityakumarx/DSA_Practice/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Bracket Sequences
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/adityakumarx/DSA_Practice/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/adityakumarx/DSA_Practice/tree/master/0022-generate-parentheses) |
 | [1021-remove-outermost-parentheses](https://github.com/adityakumarx/DSA_Practice/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/adityakumarx/DSA_Practice/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
