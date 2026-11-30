@@ -68,6 +68,7 @@ This contains DSA questions that I solve...
 | [0493-reverse-pairs](https://github.com/adityakumarx/DSA_Practice/tree/master/0493-reverse-pairs) |
 | [0540-single-element-in-a-sorted-array](https://github.com/adityakumarx/DSA_Practice/tree/master/0540-single-element-in-a-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/adityakumarx/DSA_Practice/tree/master/0560-subarray-sum-equals-k) |
+| [0682-baseball-game](https://github.com/adityakumarx/DSA_Practice/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/adityakumarx/DSA_Practice/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/adityakumarx/DSA_Practice/tree/master/0875-koko-eating-bananas) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/adityakumarx/DSA_Practice/tree/master/1011-capacity-to-ship-packages-within-d-days) |
@@ -147,6 +148,7 @@ This contains DSA questions that I solve...
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/adityakumarx/DSA_Practice/tree/master/0054-spiral-matrix) |
+| [0682-baseball-game](https://github.com/adityakumarx/DSA_Practice/tree/master/0682-baseball-game) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/adityakumarx/DSA_Practice/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Union-Find
 |  |
@@ -227,6 +229,7 @@ This contains DSA questions that I solve...
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/adityakumarx/DSA_Practice/tree/master/0020-valid-parentheses) |
+| [0682-baseball-game](https://github.com/adityakumarx/DSA_Practice/tree/master/0682-baseball-game) |
 | [1021-remove-outermost-parentheses](https://github.com/adityakumarx/DSA_Practice/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/adityakumarx/DSA_Practice/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Bracket Sequences
