@@ -172,6 +172,7 @@ This contains DSA questions that I solve...
 | [0050-powx-n](https://github.com/adityakumarx/DSA_Practice/tree/master/0050-powx-n) |
 | [0189-rotate-array](https://github.com/adityakumarx/DSA_Practice/tree/master/0189-rotate-array) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/adityakumarx/DSA_Practice/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
+| [1922-count-good-numbers](https://github.com/adityakumarx/DSA_Practice/tree/master/1922-count-good-numbers) |
 | [2235-add-two-integers](https://github.com/adityakumarx/DSA_Practice/tree/master/2235-add-two-integers) |
 | [2469-convert-the-temperature](https://github.com/adityakumarx/DSA_Practice/tree/master/2469-convert-the-temperature) |
 ## Prefix Sum
@@ -243,6 +244,7 @@ This contains DSA questions that I solve...
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/adityakumarx/DSA_Practice/tree/master/0050-powx-n) |
+| [1922-count-good-numbers](https://github.com/adityakumarx/DSA_Practice/tree/master/1922-count-good-numbers) |
 ## Manacher
 |  |
 | ------- |
