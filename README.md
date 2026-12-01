@@ -30,6 +30,7 @@ This contains DSA questions that I solve...
 | [1021-remove-outermost-parentheses](https://github.com/adityakumarx/DSA_Practice/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/adityakumarx/DSA_Practice/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/adityakumarx/DSA_Practice/tree/master/1781-sum-of-beauty-of-all-substrings) |
+| [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/adityakumarx/DSA_Practice/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 ## Array
 |  |
 | ------- |
@@ -83,6 +84,7 @@ This contains DSA questions that I solve...
 | ------- |
 | [0078-subsets](https://github.com/adityakumarx/DSA_Practice/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/adityakumarx/DSA_Practice/tree/master/0136-single-number) |
+| [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/adityakumarx/DSA_Practice/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 ## Hash Table
 |  |
 | ------- |
@@ -254,4 +256,5 @@ This contains DSA questions that I solve...
 | ------- |
 | [0022-generate-parentheses](https://github.com/adityakumarx/DSA_Practice/tree/master/0022-generate-parentheses) |
 | [0078-subsets](https://github.com/adityakumarx/DSA_Practice/tree/master/0078-subsets) |
+| [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/adityakumarx/DSA_Practice/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 <!---LeetCode Topics End-->
