@@ -28,6 +28,7 @@ This contains DSA questions that I solve...
 | [0125-valid-palindrome](https://github.com/adityakumarx/DSA_Practice/tree/master/0125-valid-palindrome) |
 | [0205-isomorphic-strings](https://github.com/adityakumarx/DSA_Practice/tree/master/0205-isomorphic-strings) |
 | [1021-remove-outermost-parentheses](https://github.com/adityakumarx/DSA_Practice/tree/master/1021-remove-outermost-parentheses) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/adityakumarx/DSA_Practice/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/adityakumarx/DSA_Practice/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/adityakumarx/DSA_Practice/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/adityakumarx/DSA_Practice/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
@@ -234,6 +235,7 @@ This contains DSA questions that I solve...
 | [0020-valid-parentheses](https://github.com/adityakumarx/DSA_Practice/tree/master/0020-valid-parentheses) |
 | [0682-baseball-game](https://github.com/adityakumarx/DSA_Practice/tree/master/0682-baseball-game) |
 | [1021-remove-outermost-parentheses](https://github.com/adityakumarx/DSA_Practice/tree/master/1021-remove-outermost-parentheses) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/adityakumarx/DSA_Practice/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/adityakumarx/DSA_Practice/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Bracket Sequences
 |  |
