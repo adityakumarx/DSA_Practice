@@ -43,6 +43,7 @@ This contains DSA questions that I solve...
 | [0031-next-permutation](https://github.com/adityakumarx/DSA_Practice/tree/master/0031-next-permutation) |
 | [0033-search-in-rotated-sorted-array](https://github.com/adityakumarx/DSA_Practice/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/adityakumarx/DSA_Practice/tree/master/0035-search-insert-position) |
+| [0039-combination-sum](https://github.com/adityakumarx/DSA_Practice/tree/master/0039-combination-sum) |
 | [0048-rotate-image](https://github.com/adityakumarx/DSA_Practice/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/adityakumarx/DSA_Practice/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/adityakumarx/DSA_Practice/tree/master/0054-spiral-matrix) |
@@ -258,6 +259,7 @@ This contains DSA questions that I solve...
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/adityakumarx/DSA_Practice/tree/master/0022-generate-parentheses) |
+| [0039-combination-sum](https://github.com/adityakumarx/DSA_Practice/tree/master/0039-combination-sum) |
 | [0078-subsets](https://github.com/adityakumarx/DSA_Practice/tree/master/0078-subsets) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/adityakumarx/DSA_Practice/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 ## Design
