@@ -274,4 +274,8 @@ This contains DSA questions that I solve...
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/adityakumarx/DSA_Practice/tree/master/0155-min-stack) |
+## Linked List
+|  |
+| ------- |
+| [0237-delete-node-in-a-linked-list](https://github.com/adityakumarx/DSA_Practice/tree/master/0237-delete-node-in-a-linked-list) |
 <!---LeetCode Topics End-->
