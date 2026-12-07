@@ -11,32 +11,18 @@
 class Solution {
 public:
     ListNode* oddEvenList(ListNode* head) {
-        int cnt=1;
-        ListNode* firstE;
-        ListNode* lastO;
-        ListNode* temp = head;
-        if(!(temp) || !(temp->next))
+        if(!head || !head->next)
         return head;
-        while(temp != nullptr){
-            ListNode* save = temp->next;
-            if(cnt==2){
-                firstE = temp;
-            }
-            if(temp->next->next){
-                temp->next = temp->next->next;
-                temp = save;
-                cnt++;
-            }
-            else if(temp->next){
-                if(cnt%2!=0)
-                lastO = temp;
-                else
-                lastO = temp->next;
-                temp->next = nullptr;
-                break;
-            }
+        ListNode* odd = head;
+        ListNode* even = head->next;
+        ListNode* evenHead = even;
+        while(even && even->next){
+            odd->next = even->next;
+            odd = odd->next;
+            even->next = odd->next;
+            even = even->next;
         }
-        lastO->next = firstE;
+        odd->next = evenHead;
         return head;
     }
 };
