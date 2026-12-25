@@ -11,42 +11,20 @@
 class Solution {
 public:
     ListNode* mergeTwoLists(ListNode* list1, ListNode* list2) {
-        ListNode* ans = nullptr;
-        ListNode* temp = nullptr;
-        do{
-            if(list2 && list1 && (list1->val >= list2->val)){
-                if(!ans)
-                ans = list2;
-                if(temp)
-                temp->next = list2;
-                temp = list2;
+        ListNode dummy;
+        ListNode* tail = &dummy;
+        while(list1 && list2){
+            if(list1->val >= list2->val){
+                tail->next = list2;
                 list2=list2->next;
             }
-            else if(list2 && list1 && (list1->val < list2->val)){
-                if(!ans)
-                ans = list1;
-                if(temp)
-                temp->next = list1;
-                temp = list1;
-                list1=list1->next;
+            else{
+                tail->next = list1;
+                list1 = list1->next;
             }
-            else if(list1){
-                if(!ans)
-                ans = list1;
-                if(temp)
-                temp->next = list1;
-                temp = list1;
-                list1=list1->next;
-            }
-            else if(list2){
-                if(!ans)
-                ans = list2;
-                if(temp)
-                temp->next = list2;
-                temp = list2;
-                list2=list2->next;
-            }
-        }while(list1!=nullptr || list2!=nullptr);
-        return ans;
+            tail=tail->next;
+        }
+        tail->next = (list1)?list1:list2;
+        return dummy.next;
     }
 };
