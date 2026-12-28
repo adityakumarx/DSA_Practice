@@ -138,6 +138,7 @@ This contains DSA questions that I solve...
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/adityakumarx/DSA_Practice/tree/master/0004-median-of-two-sorted-arrays) |
+| [0023-merge-k-sorted-lists](https://github.com/adityakumarx/DSA_Practice/tree/master/0023-merge-k-sorted-lists) |
 | [0053-maximum-subarray](https://github.com/adityakumarx/DSA_Practice/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/adityakumarx/DSA_Practice/tree/master/0169-majority-element) |
 | [0240-search-a-2d-matrix-ii](https://github.com/adityakumarx/DSA_Practice/tree/master/0240-search-a-2d-matrix-ii) |
@@ -232,6 +233,7 @@ This contains DSA questions that I solve...
 ## Merge Sort
 |  |
 | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/adityakumarx/DSA_Practice/tree/master/0023-merge-k-sorted-lists) |
 | [0493-reverse-pairs](https://github.com/adityakumarx/DSA_Practice/tree/master/0493-reverse-pairs) |
 ## Ordered Set
 |  |
@@ -294,6 +296,7 @@ This contains DSA questions that I solve...
 | [0002-add-two-numbers](https://github.com/adityakumarx/DSA_Practice/tree/master/0002-add-two-numbers) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/adityakumarx/DSA_Practice/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0021-merge-two-sorted-lists](https://github.com/adityakumarx/DSA_Practice/tree/master/0021-merge-two-sorted-lists) |
+| [0023-merge-k-sorted-lists](https://github.com/adityakumarx/DSA_Practice/tree/master/0023-merge-k-sorted-lists) |
 | [0061-rotate-list](https://github.com/adityakumarx/DSA_Practice/tree/master/0061-rotate-list) |
 | [0141-linked-list-cycle](https://github.com/adityakumarx/DSA_Practice/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/adityakumarx/DSA_Practice/tree/master/0142-linked-list-cycle-ii) |
@@ -308,4 +311,12 @@ This contains DSA questions that I solve...
 | ------- |
 | [0141-linked-list-cycle](https://github.com/adityakumarx/DSA_Practice/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/adityakumarx/DSA_Practice/tree/master/0142-linked-list-cycle-ii) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/adityakumarx/DSA_Practice/tree/master/0023-merge-k-sorted-lists) |
+## Tournament Sort
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/adityakumarx/DSA_Practice/tree/master/0023-merge-k-sorted-lists) |
 <!---LeetCode Topics End-->
