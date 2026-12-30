@@ -18,6 +18,7 @@ This contains DSA questions that I solve...
 | [0125-valid-palindrome](https://github.com/adityakumarx/DSA_Practice/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/adityakumarx/DSA_Practice/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/adityakumarx/DSA_Practice/tree/master/0142-linked-list-cycle-ii) |
+| [0148-sort-list](https://github.com/adityakumarx/DSA_Practice/tree/master/0148-sort-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/adityakumarx/DSA_Practice/tree/master/0160-intersection-of-two-linked-lists) |
 | [0189-rotate-array](https://github.com/adityakumarx/DSA_Practice/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/adityakumarx/DSA_Practice/tree/master/0283-move-zeroes) |
@@ -122,6 +123,7 @@ This contains DSA questions that I solve...
 | [0056-merge-intervals](https://github.com/adityakumarx/DSA_Practice/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/adityakumarx/DSA_Practice/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/adityakumarx/DSA_Practice/tree/master/0088-merge-sorted-array) |
+| [0148-sort-list](https://github.com/adityakumarx/DSA_Practice/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/adityakumarx/DSA_Practice/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/adityakumarx/DSA_Practice/tree/master/0229-majority-element-ii) |
 | [2126-destroying-asteroids](https://github.com/adityakumarx/DSA_Practice/tree/master/2126-destroying-asteroids) |
@@ -140,6 +142,7 @@ This contains DSA questions that I solve...
 | [0004-median-of-two-sorted-arrays](https://github.com/adityakumarx/DSA_Practice/tree/master/0004-median-of-two-sorted-arrays) |
 | [0023-merge-k-sorted-lists](https://github.com/adityakumarx/DSA_Practice/tree/master/0023-merge-k-sorted-lists) |
 | [0053-maximum-subarray](https://github.com/adityakumarx/DSA_Practice/tree/master/0053-maximum-subarray) |
+| [0148-sort-list](https://github.com/adityakumarx/DSA_Practice/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/adityakumarx/DSA_Practice/tree/master/0169-majority-element) |
 | [0240-search-a-2d-matrix-ii](https://github.com/adityakumarx/DSA_Practice/tree/master/0240-search-a-2d-matrix-ii) |
 | [0493-reverse-pairs](https://github.com/adityakumarx/DSA_Practice/tree/master/0493-reverse-pairs) |
@@ -234,6 +237,7 @@ This contains DSA questions that I solve...
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/adityakumarx/DSA_Practice/tree/master/0023-merge-k-sorted-lists) |
+| [0148-sort-list](https://github.com/adityakumarx/DSA_Practice/tree/master/0148-sort-list) |
 | [0493-reverse-pairs](https://github.com/adityakumarx/DSA_Practice/tree/master/0493-reverse-pairs) |
 ## Ordered Set
 |  |
@@ -300,6 +304,7 @@ This contains DSA questions that I solve...
 | [0061-rotate-list](https://github.com/adityakumarx/DSA_Practice/tree/master/0061-rotate-list) |
 | [0141-linked-list-cycle](https://github.com/adityakumarx/DSA_Practice/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/adityakumarx/DSA_Practice/tree/master/0142-linked-list-cycle-ii) |
+| [0148-sort-list](https://github.com/adityakumarx/DSA_Practice/tree/master/0148-sort-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/adityakumarx/DSA_Practice/tree/master/0160-intersection-of-two-linked-lists) |
 | [0206-reverse-linked-list](https://github.com/adityakumarx/DSA_Practice/tree/master/0206-reverse-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/adityakumarx/DSA_Practice/tree/master/0237-delete-node-in-a-linked-list) |
