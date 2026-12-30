@@ -274,6 +274,7 @@ This contains DSA questions that I solve...
 | ------- |
 | [0002-add-two-numbers](https://github.com/adityakumarx/DSA_Practice/tree/master/0002-add-two-numbers) |
 | [0021-merge-two-sorted-lists](https://github.com/adityakumarx/DSA_Practice/tree/master/0021-merge-two-sorted-lists) |
+| [0024-swap-nodes-in-pairs](https://github.com/adityakumarx/DSA_Practice/tree/master/0024-swap-nodes-in-pairs) |
 | [0050-powx-n](https://github.com/adityakumarx/DSA_Practice/tree/master/0050-powx-n) |
 | [0206-reverse-linked-list](https://github.com/adityakumarx/DSA_Practice/tree/master/0206-reverse-linked-list) |
 | [1922-count-good-numbers](https://github.com/adityakumarx/DSA_Practice/tree/master/1922-count-good-numbers) |
@@ -302,6 +303,7 @@ This contains DSA questions that I solve...
 | [0019-remove-nth-node-from-end-of-list](https://github.com/adityakumarx/DSA_Practice/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0021-merge-two-sorted-lists](https://github.com/adityakumarx/DSA_Practice/tree/master/0021-merge-two-sorted-lists) |
 | [0023-merge-k-sorted-lists](https://github.com/adityakumarx/DSA_Practice/tree/master/0023-merge-k-sorted-lists) |
+| [0024-swap-nodes-in-pairs](https://github.com/adityakumarx/DSA_Practice/tree/master/0024-swap-nodes-in-pairs) |
 | [0061-rotate-list](https://github.com/adityakumarx/DSA_Practice/tree/master/0061-rotate-list) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/adityakumarx/DSA_Practice/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0138-copy-list-with-random-pointer](https://github.com/adityakumarx/DSA_Practice/tree/master/0138-copy-list-with-random-pointer) |
