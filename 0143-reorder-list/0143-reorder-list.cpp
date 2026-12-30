@@ -32,20 +32,13 @@ public:
             prev = curr;
             curr = temp;
         }
-        bool flag = false;
-        while(head1 && head2){
-            if(!flag){
-                ListNode* temp = head1->next;
-                head1->next = head2;
-                head1=temp;
-                flag = true;
-            }
-            else{
-                ListNode* temp = head2->next;
-                head2->next = head1;
-                head2 = temp;
-                flag = false;
-            }
+        while(head2){
+            ListNode* next1 = head1->next;
+            ListNode* next2 = head2->next;
+            head1->next = head2;
+            head2->next = next1;
+            head1 = next1;
+            head2 = next2;
         }
     }
 };
