@@ -18,6 +18,7 @@ This contains DSA questions that I solve...
 | [0125-valid-palindrome](https://github.com/adityakumarx/DSA_Practice/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/adityakumarx/DSA_Practice/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/adityakumarx/DSA_Practice/tree/master/0142-linked-list-cycle-ii) |
+| [0143-reorder-list](https://github.com/adityakumarx/DSA_Practice/tree/master/0143-reorder-list) |
 | [0148-sort-list](https://github.com/adityakumarx/DSA_Practice/tree/master/0148-sort-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/adityakumarx/DSA_Practice/tree/master/0160-intersection-of-two-linked-lists) |
 | [0189-rotate-array](https://github.com/adityakumarx/DSA_Practice/tree/master/0189-rotate-array) |
@@ -257,6 +258,7 @@ This contains DSA questions that I solve...
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/adityakumarx/DSA_Practice/tree/master/0020-valid-parentheses) |
+| [0143-reorder-list](https://github.com/adityakumarx/DSA_Practice/tree/master/0143-reorder-list) |
 | [0155-min-stack](https://github.com/adityakumarx/DSA_Practice/tree/master/0155-min-stack) |
 | [0682-baseball-game](https://github.com/adityakumarx/DSA_Practice/tree/master/0682-baseball-game) |
 | [1021-remove-outermost-parentheses](https://github.com/adityakumarx/DSA_Practice/tree/master/1021-remove-outermost-parentheses) |
@@ -276,6 +278,7 @@ This contains DSA questions that I solve...
 | [0021-merge-two-sorted-lists](https://github.com/adityakumarx/DSA_Practice/tree/master/0021-merge-two-sorted-lists) |
 | [0024-swap-nodes-in-pairs](https://github.com/adityakumarx/DSA_Practice/tree/master/0024-swap-nodes-in-pairs) |
 | [0050-powx-n](https://github.com/adityakumarx/DSA_Practice/tree/master/0050-powx-n) |
+| [0143-reorder-list](https://github.com/adityakumarx/DSA_Practice/tree/master/0143-reorder-list) |
 | [0206-reverse-linked-list](https://github.com/adityakumarx/DSA_Practice/tree/master/0206-reverse-linked-list) |
 | [1922-count-good-numbers](https://github.com/adityakumarx/DSA_Practice/tree/master/1922-count-good-numbers) |
 ## Manacher
@@ -309,6 +312,7 @@ This contains DSA questions that I solve...
 | [0138-copy-list-with-random-pointer](https://github.com/adityakumarx/DSA_Practice/tree/master/0138-copy-list-with-random-pointer) |
 | [0141-linked-list-cycle](https://github.com/adityakumarx/DSA_Practice/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/adityakumarx/DSA_Practice/tree/master/0142-linked-list-cycle-ii) |
+| [0143-reorder-list](https://github.com/adityakumarx/DSA_Practice/tree/master/0143-reorder-list) |
 | [0148-sort-list](https://github.com/adityakumarx/DSA_Practice/tree/master/0148-sort-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/adityakumarx/DSA_Practice/tree/master/0160-intersection-of-two-linked-lists) |
 | [0206-reverse-linked-list](https://github.com/adityakumarx/DSA_Practice/tree/master/0206-reverse-linked-list) |
