@@ -101,6 +101,7 @@ This contains DSA questions that I solve...
 | [0078-subsets](https://github.com/adityakumarx/DSA_Practice/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/adityakumarx/DSA_Practice/tree/master/0090-subsets-ii) |
 | [0136-single-number](https://github.com/adityakumarx/DSA_Practice/tree/master/0136-single-number) |
+| [0231-power-of-two](https://github.com/adityakumarx/DSA_Practice/tree/master/0231-power-of-two) |
 | [0287-find-the-duplicate-number](https://github.com/adityakumarx/DSA_Practice/tree/master/0287-find-the-duplicate-number) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/adityakumarx/DSA_Practice/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 ## Hash Table
@@ -200,6 +201,7 @@ This contains DSA questions that I solve...
 | [0048-rotate-image](https://github.com/adityakumarx/DSA_Practice/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/adityakumarx/DSA_Practice/tree/master/0050-powx-n) |
 | [0189-rotate-array](https://github.com/adityakumarx/DSA_Practice/tree/master/0189-rotate-array) |
+| [0231-power-of-two](https://github.com/adityakumarx/DSA_Practice/tree/master/0231-power-of-two) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/adityakumarx/DSA_Practice/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1922-count-good-numbers](https://github.com/adityakumarx/DSA_Practice/tree/master/1922-count-good-numbers) |
 | [2235-add-two-integers](https://github.com/adityakumarx/DSA_Practice/tree/master/2235-add-two-integers) |
@@ -284,6 +286,7 @@ This contains DSA questions that I solve...
 | [0050-powx-n](https://github.com/adityakumarx/DSA_Practice/tree/master/0050-powx-n) |
 | [0143-reorder-list](https://github.com/adityakumarx/DSA_Practice/tree/master/0143-reorder-list) |
 | [0206-reverse-linked-list](https://github.com/adityakumarx/DSA_Practice/tree/master/0206-reverse-linked-list) |
+| [0231-power-of-two](https://github.com/adityakumarx/DSA_Practice/tree/master/0231-power-of-two) |
 | [1922-count-good-numbers](https://github.com/adityakumarx/DSA_Practice/tree/master/1922-count-good-numbers) |
 ## Manacher
 |  |
