@@ -104,6 +104,7 @@ This contains DSA questions that I solve...
 | [0191-number-of-1-bits](https://github.com/adityakumarx/DSA_Practice/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/adityakumarx/DSA_Practice/tree/master/0231-power-of-two) |
 | [0287-find-the-duplicate-number](https://github.com/adityakumarx/DSA_Practice/tree/master/0287-find-the-duplicate-number) |
+| [2220-minimum-bit-flips-to-convert-number](https://github.com/adityakumarx/DSA_Practice/tree/master/2220-minimum-bit-flips-to-convert-number) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/adityakumarx/DSA_Practice/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 ## Hash Table
 |  |
